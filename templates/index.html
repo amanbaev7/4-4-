@@ -1,0 +1,12 @@
+{% if setting %}
+    <h1>{{ setting.title }}</h1>
+    <p>{{ setting.descriptions }}</p>
+    {% if setting.logo %}
+        <img src="{{ setting.logo.url }}" alt="Логотип">
+    {% endif %}
+    <p>Телефон: {{ setting.phone }}</p>
+    <p>Email: {{ setting.email }}</p>
+    <p>Адрес: {{ setting.address }}</p>
+{% else %}
+    <p>Настройки сайта пока нет.</p>
+{% endif %}
